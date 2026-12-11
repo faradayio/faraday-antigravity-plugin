@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "faraday",
+  "displayName": "Faraday",
+  "version": "1.0.0",
+  "description": "Connect your Faraday account to bring in customer data, use Faraday consumer data, build audiences and models, and send predictions to your destinations.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show me what's set up in my Faraday account and how it connects.",
+    "Build a model that predicts which of my customers will churn.",
+    "Send my best leads and their scores to my CRM."
+  ],
+  "author": {
+    "name": "Faraday",
+    "email": "support@faraday.ai",
+    "url": "https://faraday.ai"
+  },
+  "homepage": "https://faraday.ai",
+  "repository": "https://github.com/faradayio/faraday-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "faraday",
+    "customer-data",
+    "consumer-data",
+    "audiences",
+    "predictive-modeling",
+    "personalization",
+    "marketing",
+    "crm"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "configuration": {
+      "serverUrl": "https://mcp.faraday.ai/mcp"
+    }
+  }
+}
